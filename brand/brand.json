@@ -19,13 +19,7 @@
 			"role": "Primary UI, Headings & Display Typeface",
 			"cssVariable": "--font-fredoka",
 			"fallback": "system-ui, -apple-system, sans-serif",
-			"weights": [
-				300,
-				400,
-				500,
-				600,
-				700
-			],
+			"weights": [300, 400, 500, 600, 700],
 			"googleFontsUrl": "https://fonts.google.com/specimen/Fredoka",
 			"stylesheetUrl": "https://fonts.googleapis.com/css2?family=Fredoka:wght@300..700&display=swap"
 		},
@@ -34,11 +28,7 @@
 			"role": "Code Blocks, CLI Output, Keybinds & Technical Identifiers",
 			"cssVariable": "--font-cascadia",
 			"fallback": "ui-monospace, SFMono-Regular, Menlo, monospace",
-			"weights": [
-				400,
-				600,
-				700
-			],
+			"weights": [400, 600, 700],
 			"googleFontsUrl": "https://fonts.google.com/specimen/Cascadia+Code",
 			"stylesheetUrl": "https://fonts.googleapis.com/css2?family=Cascadia+Code:wght@400..700&display=swap"
 		}
@@ -1167,5 +1157,19 @@
 				}
 			}
 		}
-	]
+	],
+	"signature": {
+		"name": "Xernerx Studios Frameless Mail Signature",
+		"logicalSize": {
+			"width": 360,
+			"height": 114
+		},
+		"retinaSize": {
+			"width": 1080,
+			"height": 342,
+			"scale": 3
+		},
+		"svg": "https://www.xernerx.com/signature.svg",
+		"png": "https://www.xernerx.com/signature.png"
+	}
 }
