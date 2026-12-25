@@ -14,14 +14,15 @@ For our full interactive Security & Licensing overview, visit **[https://xernerx
 
 Security updates and patches are actively applied to the latest **Production (`latest`)** and **Canary (`canary`)** deployments across our ecosystem:
 
-| Target / Workspace                                                                                                                                                                                                                            | Supported Versions         | Security Updates |
-| :-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | :------------------------- | :--------------- |
-| **Xernerx Web Suite** (`*.xernerx.com` — `www`, `app`, `account`, `portal`, `store`, `docs`, `info`, `blog`, `admin`, `hosting`)                                                                                                              | Production & Canary (`v5`) | ✅ Active        |
-| **Core Backend & Media** (`api.xernerx.com`, `cdn.xernerx.com`, `haste.xernerx.com`, `services/websocket`)                                                                                                                                    | `/v1/*`, `/secure/*`, `ws` | ✅ Active        |
-| **Xernerx Desktop & Mobile Clients** (`clients/desktop`, `clients/mobile` — Stable & Canary channels)                                                                                                                                         | `>= 2.x`                   | ✅ Active        |
-| **Official Discord Bots** (`Virtue`, `YourApps`, `Metamorphosis`, `Zodiac`, `To-Do List Bot`, `Xernerx App`, `Xernerx Bot`)                                                                                                                   | Current Hosted Production  | ✅ Active        |
-| **Open-Source SDKs, Examples & Docs** (`xernerx`, `@xernerx/framework`, `@xernerx/commands`, `@xernerx/extension-builder`, `@xernerx/hooks`, `@xernerx/stats`, `@xernerx/terminal`, `@xernerx/websocket`, `Xernerx/examples`, `Xernerx/docs`) | Latest Minor Release       | ✅ Active        |
-| **Legacy / Deprecated Generations** (`v1` – `v4`)                                                                                                                                                                                             | `< 5.0.0`                  | ❌ End of Life   |
+| Target / Workspace                                                                                                                                                                                                                          | Supported Versions          | Security Updates |
+| :------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ | :-------------------------- | :--------------- |
+| **Xernerx Web Suite** (`*.xernerx.com` — web apps: `www`, `app`, `account`, `portal`, `store`, `docs`, `info`, `blog`, `translate`, `admin`, `hosting`, `panel`)                                                                            | Production & Canary (`v5`)  | ✅ Active        |
+| **Core Backend, Media & Hosting Daemon** (`api.xernerx.com`, `cdn.xernerx.com`, `haste.xernerx.com`, `services/websocket`, `Xernerx/hosting` Wings)                                                                                         | `/v1/*`, `/secure/*`, `ws`  | ✅ Active        |
+| **Xernerx Pulse** (`pulse.xernerx.com`, `relay.pulse.xernerx.com`, Desktop, Mobile & Headless clients — `Xernerx/pulse`)                                                                                                                    | Production & Latest Release | ✅ Active        |
+| **Xernerx Desktop & Mobile Clients** (`clients/desktop`, `clients/mobile` — Stable & Canary channels)                                                                                                                                       | `>= 2.x`                    | ✅ Active        |
+| **Official Discord Bots & Services** (`Virtue`, `YourApps`, `Metamorphosis`, `Zodiac`, `Zodiac Stats`, `To-Do List Bot`, `Xernerx App`, `Xernerx Bot`)                                                                                                                 | Current Hosted Production   | ✅ Active        |
+| **Developer SDKs, Docs & Examples** (`xernerx`, `@xernerx/framework`, `@xernerx/commands`, `@xernerx/extension-builder`, `@xernerx/hooks`, `@xernerx/stats`, `@xernerx/terminal`, `@xernerx/websocket`, `Xernerx/docs`, `Xernerx/examples`) | Latest Minor Release        | ✅ Active        |
+| **Legacy / Deprecated Generations** (`v1` – `v4`)                                                                                                                                                                                           | `< 5.0.0`                   | ❌ End of Life   |
 
 ---
 
@@ -38,7 +39,7 @@ If you discover a security vulnerability anywhere in the Xernerx ecosystem, plea
 
 To help us triage and resolve the issue as quickly as possible, please include:
 
-1. **Affected Component:** The specific subdomain (e.g., `api.xernerx.com`, `portal.xernerx.com`, `haste.xernerx.com`), bot (`Virtue`, `YourApps`, `Xernerx App`), Desktop Client version, or NPM package (`@xernerx/*`).
+1. **Affected Component:** The specific subdomain (e.g., `api.xernerx.com`, `portal.xernerx.com`, `haste.xernerx.com`, `pulse.xernerx.com`), bot (`Virtue`, `YourApps`, `Xernerx App`), Desktop/Mobile/Headless Client version, or NPM package (`@xernerx/*`).
 2. **Vulnerability Type:** e.g., authentication/authorization bypass, IDOR, SSRF, XSS, CSRF, token leakage, or privilege escalation.
 3. **Step-by-Step Reproduction:** Clear instructions, HTTP request/response samples, or a minimal proof-of-concept (PoC) demonstrating the issue.
 4. **Impact Assessment:** What an attacker could realistically achieve and which privacy tier (`public`, `limited`, or `private`) is affected.
@@ -72,3 +73,4 @@ Xernerx Studios supports good-faith security research. We will not pursue legal 
 - **Terms of Service:** [https://xernerx.com/terms](https://xernerx.com/terms)
 - **Privacy Policy:** [https://xernerx.com/privacy](https://xernerx.com/privacy)
 - **Cookie Policy:** [https://xernerx.com/cookies](https://xernerx.com/cookies)
+- **Internal Developer Policy:** [https://xernerx.com/developer-policy](https://xernerx.com/developer-policy)

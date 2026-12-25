@@ -27,9 +27,9 @@ The following 8 standalone npm SDK repositories are open-source under the **[Apa
 - [`Xernerx/xernerx-terminal`](https://github.com/Xernerx/xernerx-terminal) — `@xernerx/terminal` scoped CLI logger and TTY spinner
 - [`Xernerx/xernerx-websocket`](https://github.com/Xernerx/xernerx-websocket) — `@xernerx/websocket` bidirectional WebSocket JSON-RPC client
 
-### 2. Proprietary Platform, Documentation, Examples & SaaS Applications (`Xernerx Proprietary & SaaS License v1.0`)
+### 2. Proprietary Platform, Documentation, Examples & SaaS Applications (`Xernerx Proprietary & SaaS License v1.2`)
 
-First-party hosted applications and internal repositories—including the **Xernerx Suite** (`Xernerx/suite` — all 13 `*.xernerx.com` web apps, `services/*`, and `clients/desktop` / `clients/mobile`), official Discord bots (**Virtue** in `Xernerx/Virtue`, **YourApps** in `Xernerx/YourApps`, **To-Do List Bot**, **Metamorphosis**, **Zodiac**, **Xernerx App**, **Xernerx Bot**), the TypeDoc artifact registry (`Xernerx/docs`), starter templates (`Xernerx/examples`), and organization governance (`Xernerx/.github`)—are governed by the **[Xernerx Studios Proprietary & SaaS License v1.0](https://xernerx.com/license)**.
+First-party hosted applications and internal repositories—including the **Xernerx Suite** (`Xernerx/suite` — all 15 `*.xernerx.com` web apps including `translate`, `hosting`, and `panel`, `services/*`, and `clients/desktop` / `clients/mobile`), **Xernerx Pulse** (`Xernerx/pulse` — Pulse Cloud, Pulse Relay, and Desktop, Mobile & Headless clients), the **Xernerx Hosting Node Daemon (`Wings`)** (`Xernerx/hosting`), official Discord bots and services (**Virtue** in `Xernerx/Virtue`, **YourApps** in `Xernerx/YourApps`, **To-Do List Bot**, **Metamorphosis**, **Zodiac**, **Zodiac Stats**, **Xernerx App**, **Xernerx Bot**), the TypeDoc artifact registry (`Xernerx/docs`), starter templates (`Xernerx/examples`), and organization governance (`Xernerx/.github`)—are governed by the **[Xernerx Studios Proprietary & SaaS License v1.2](https://xernerx.com/license)**.
 
 For hosted platform bugs, feature requests, or roadmap feedback, please use our public feedback hub:
 
@@ -37,7 +37,7 @@ For hosted platform bugs, feature requests, or roadmap feedback, please use our 
 - 💡 **Submit a Feature Suggestion:** [https://info.xernerx.com/suggestions](https://info.xernerx.com/suggestions)
 - 🗺️ **View the Public Roadmap:** [https://info.xernerx.com/roadmap](https://info.xernerx.com/roadmap)
 
-> **Authorized Staff, Moderators & Translators (`Xernerx/suite`):** After cloning `suite`, run `pnpm install` and `pnpm dev` (or `pnpm suite dev`). The internal `suite` CLI automatically bootstraps `.env`, starts a persistent local `mongodb-memory-server` in `.xernerx/database` (`27017`), and orchestrates all 13 Next.js applications (`4000`–`4012`) and the WebSocket gateway (`5000`) via an on-demand lazy proxy. Use `pnpm suite commit` to format, prune modified locale keys, and generate per-workspace changesets.
+> **Authorized Staff, Moderators & Translators (`Xernerx/suite` & `Xernerx/pulse`):** After cloning `suite`, run `pnpm install` and `pnpm dev` (or `pnpm suite dev`). The internal `suite` CLI automatically bootstraps `.env`, starts a persistent local `mongodb-memory-server` in `.xernerx/database` (`27017`), and orchestrates all 15 Next.js applications (`4000`–`4015`) and the WebSocket gateway (`5000`) via an on-demand lazy proxy. Use `pnpm suite commit` to format, prune modified locale keys, and generate per-workspace changesets. In `Xernerx/pulse`, run `pnpm install` and `pnpm dev` to orchestrate Relay (`:5000`), Cloud (`:4000`), Desktop (`:4001`), and Mobile locally.
 
 > **Security Vulnerabilities:** Never report security vulnerabilities in public issues or pull requests. Please follow our [Security Policy](./SECURITY.md) and email **[security@xernerx.com](mailto:security@xernerx.com)**.
 
@@ -47,13 +47,13 @@ For hosted platform bugs, feature requests, or roadmap feedback, please use our 
 
 ### Prerequisites
 
-- **Node.js:** `>= 20.x` (LTS recommended)
-- **Package Manager:** `pnpm` (`>= 10.x` / `11.x`) — **Never use `npm install` or `yarn`** (`pnpm-lock.yaml` is strictly enforced).
+- **Node.js:** `>= 24.x` for `@xernerx/*` SDK packages (`>= 20.x` for `Xernerx/pulse`)
+- **Package Manager:** `pnpm` (`>= 10.x` / `12.x`) — **Never use `npm install` or `yarn`** (`pnpm-lock.yaml` is strictly enforced).
 - **TypeScript:** Strict mode (`"strict": true`) across all packages.
 
 ### Getting Started
 
-1. **Fork & Clone** the target package repository (e.g. `Xernerx/framework`).
+1. **Fork & Clone** the target package repository (e.g. `Xernerx/xernerx-framework`).
 2. **Create a Feature Branch** off `main`:
     ```bash
     git checkout -b feat/your-feature-name
